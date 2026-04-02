@@ -4,7 +4,67 @@
 
 Built from a comprehensive reading of all 55 chapters of **韩非子** (Han Feizi), the foundational text of Chinese Legalist philosophy, 全本全注全译丛书 edition (中华书局).
 
-Han Feizi (c. 281–233 BCE) was a prince, a stutterer, and the greatest systems thinker of ancient China. He saw through every illusion — virtue-signaling, trusting appearances, confusing past solutions with present problems — and paid with his life for speaking uncomfortable truths. His ideas on incentive design, institutional governance, and human nature remain devastatingly relevant.
+---
+
+## Who is Han Feizi?
+
+**Han Fei** (韩非, c. 281–233 BCE) is one of history's most important political philosophers — and one of the least known in the West. If Machiavelli is the Western mind that dared to describe power as it actually works, Han Feizi is his Chinese predecessor by 1,700 years, and he went far deeper.
+
+### The Man
+
+Han Fei was born a **prince of the state of Han**, one of the seven warring kingdoms in ancient China. He had a severe **stutter** that made him unable to speak persuasively — so he became one of the most devastating writers in Chinese history. He studied under **Xunzi** (the Confucian philosopher who argued human nature is self-interested), alongside **Li Si**, who would later become Prime Minister of the Qin dynasty.
+
+Han Fei repeatedly urged his king to reform the state of Han through institutional governance. **He was ignored every time.** His writings eventually reached the King of Qin (the future **First Emperor of China**), who was so impressed he said: *"If I could meet this man and associate with him, I would die without regret."*
+
+Han Fei traveled to Qin — where his former classmate Li Si, now in power and jealous of his brilliance, **had him imprisoned and poisoned**. He was approximately 48 years old. The man who understood power better than anyone was destroyed by it. The ideas survived. The Qin dynasty that adopted his framework went on to **unify China for the first time in history**.
+
+### The Ideas
+
+Han Feizi is the founding text of **Legalism** (法家, Fajia) — a school of thought focused not on how people *should* behave (Confucianism) or how to achieve inner peace (Daoism), but on **how to build systems that work regardless of whether people are good or bad.**
+
+His core insight: **Don't build organizations that require people to be virtuous. Build organizations where the self-interested choice is also the productive choice.** This makes him the world's first systematic thinker about **incentive design**, **institutional governance**, and **principal-agent problems** — concepts the West wouldn't formalize until the 20th century.
+
+### Why He Matters Today
+
+Han Feizi's ideas are strikingly modern:
+
+| Han Feizi (230 BCE) | Modern Equivalent |
+|---|---|
+| 形名参同 — Match words to results | **OKRs / accountability frameworks** |
+| 法术势 — Law, Method, Position | **Institutional design + management science + game theory** |
+| 二柄 — The Two Handles (reward & punishment) | **Incentive alignment / compensation design** |
+| 八奸 — Eight paths of organizational corruption | **Insider threat modeling** |
+| 参伍 — Cross-verify all information | **Independent audit / separation of concerns** |
+| 五蠹 — Five types of organizational parasites | **Organizational dead weight analysis** |
+| 世异则事异 — Different times need different methods | **Agile / adaptive strategy** |
+| 任数不任人 — Rely on systems, not individuals | **Process over heroes / bus factor reduction** |
+
+He was writing about **principal-agent problems** 2,200 years before economists gave them a name. He was designing **incentive-compatible mechanisms** millennia before mechanism design became a Nobel Prize-winning field. He understood that **information asymmetry** between leaders and subordinates is the fundamental challenge of all organizations — and proposed specific techniques to address it.
+
+### How He Compares
+
+| Thinker | Focus | Assumption about people |
+|---|---|---|
+| **Confucius** | Moral cultivation, ritual, relationships | People can be made good through education |
+| **Laozi** | Natural harmony, non-interference | People are naturally good if left alone |
+| **Machiavelli** | Power acquisition and maintenance | People are fickle and self-interested |
+| **Han Feizi** | **System design that works with self-interest** | **People are self-interested — design for it** |
+
+Machiavelli tells the prince how to *hold* power. Han Feizi tells the leader how to **build a system that generates good outcomes whether the leader is brilliant or mediocre**. His target is not the exceptional ruler — it's the *average* one: *"使中主守法术...则万不失矣"* — "Let a mediocre ruler follow the system, and nothing will go wrong."
+
+### The Book
+
+The **韩非子** contains 55 chapters totaling over 100,000 characters — making it one of the longest single-author works to survive from pre-imperial China. It includes:
+
+- **Political philosophy** — systematic arguments about law, power, and governance
+- **Psychological analysis** — the deepest treatment of persuasion psychology in ancient literature (说难)
+- **Historical case studies** — hundreds of stories from Chinese history analyzed for strategic lessons
+- **Organizational diagnostics** — checklists of failure modes (47 signs of ruin, 8 paths of corruption, 10 leadership faults)
+- **Daoist reinterpretation** — Han Fei reread Laozi through a Legalist lens, producing some of the most original commentary on the Dao De Jing
+
+The historian **Sima Qian** was so moved by the chapter 孤愤 (Solitary Indignation) — Han Fei's essay about why reformers are always destroyed by the institutions they try to fix — that he cited it as inspiration for completing his own life's work under persecution.
+
+---
 
 ## Skills
 
